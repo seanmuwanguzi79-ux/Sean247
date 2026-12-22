@@ -106,7 +106,8 @@ function sendToSean(){
  let d=document.getElementById('itemDesc').value;
  if(!n || !i || !p){alert('Please fill Name, Item Name and Price'); return;}
  let msg = "Hi Sean24/7! I want to post an item:%0A%0AName: " + encodeURIComponent(n) + "%0AItem: " + encodeURIComponent(i) + "%0ACategory: " + encodeURIComponent(c) + "%0APrice/Trade: " + encodeURIComponent(p) + "%0ALocation: " + encodeURIComponent(l) + "%0ADetails: " + encodeURIComponent(d) + "%0A%0APlease post it for me!";
- window.open("https://wa.me/256791523390?text=" + msg, "_blank");
+ msg+="\n\nI will send the photo now";
+  window.open("https://wa.me/256791523390?text=" + msg, "_blank");
 }
 </script>
 </body>
